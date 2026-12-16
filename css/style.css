@@ -267,6 +267,52 @@ img {
   outline-color: var(--gold);
 }
 
+/* Produkter och Om */
+.page-content {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.page-title,
+.about-description h2 {
+  font-family: "Libre Baskerville", Georgia, serif;
+  line-height: 1.2;
+}
+
+.page-title {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-card {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background-color: var(--white);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.about-description {
+  display: grid;
+  max-width: 62ch;
+  gap: 1rem;
+  font-size: 1.125rem;
+}
+
+.about-description h2 {
+  margin: 0.5rem 0 0;
+  font-size: 1.5rem;
+}
+
 @media (min-width: 48rem) {
   .header-inner {
     grid-template-areas: "brand nav cart";
@@ -302,5 +348,16 @@ img {
 
   .footer-inner {
     font-size: clamp(0.875rem, 1.35vw, 1rem);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (min-width: 64rem) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
