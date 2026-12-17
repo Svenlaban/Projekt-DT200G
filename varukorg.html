@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Se dina valda byggset i Byggbodens demovarukorg.">
+    <title>Varukorg | Byggboden</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/ikon.ico">
+    <link rel="icon" type="image/png" sizes="128x128" href="images/ikon.png">
+    <script src="js/webshop.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link button" href="#innehall">Hoppa till innehållet</a>
+
+    <header class="site-header" id="start">
+      <div class="header-inner shell">
+        <a class="brand" href="index.html">
+          <img src="images/logotyp.svg" alt="Byggboden" width="144" height="36">
+        </a>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+          <ul>
+            <li><a href="index.html">Start</a></li>
+            <li><a href="produkter.html">Produkter</a></li>
+            <li><a href="om.html">Om</a></li>
+          </ul>
+        </nav>
+
+        <a class="cart-link" href="varukorg.html" aria-current="page">
+          Varukorg <span class="cart-count items-in-basket" data-cart-count>0</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="shell page-content" id="innehall" tabindex="-1">
+      <h1 class="page-title">Varukorg</h1>
+
+      <div class="cart-panel">
+        <ul class="cart-list" id="basket" aria-label="Valda byggset" aria-live="polite">
+          <li>Din varukorg är tom.</li>
+        </ul>
+        <div class="cart-actions">
+          <a class="button" href="produkter.html">Se alla byggset</a>
+          <button class="button checkout-button" type="button" onclick="emptyBasket()">
+            Töm varukorgen
+          </button>
+        </div>
+        <div class="cart-notice" id="notify" role="status"></div>
+        <noscript><p>Aktivera JavaScript för att använda varukorgen.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner shell">
+        <p>Byggboden · Fiktiv webbutik för DT200G</p>
+        <a href="#start">Till början</a>
+      </div>
+    </footer>
+  </body>
+</html>

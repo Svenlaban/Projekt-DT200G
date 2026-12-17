@@ -8,6 +8,7 @@
       content="Retro Jukebox, LEGO set 40914, hos Byggboden."
     />
     <script src="js/produktgalleri.js" defer></script>
+    <script src="js/webshop.js" defer></script>
     <title>Retro Jukebox | Byggboden</title>
 
     <link rel="stylesheet" href="css/style.css" />
@@ -39,7 +40,8 @@
         </nav>
 
         <a class="cart-link" href="varukorg.html">
-          Varukorg <span class="cart-count" data-cart-count>0</span>
+          Varukorg
+          <span class="cart-count items-in-basket" data-cart-count>0</span>
         </a>
       </div>
     </header>
@@ -128,9 +130,23 @@
             Setet innehåller också en mindre jukebox och en minifigur.
           </p>
           <p class="product-price">399 kr</p>
-          <button class="button" type="button" disabled>
+          <button
+            class="button"
+            type="button"
+            onclick="
+              addToBasket(
+                this,
+                '40914',
+                'Retro Jukebox',
+                399,
+                'images/mini-jukebox-front.png',
+                true,
+              )
+            "
+          >
             Lägg till i varukorg
           </button>
+          <div class="cart-notice" id="notify" role="status"></div>
         </div>
       </article>
     </main>

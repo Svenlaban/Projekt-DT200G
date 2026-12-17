@@ -8,6 +8,7 @@
       content="LEGO Marvel Avengers: Doomsday Quinjet, set 76347, hos Byggboden."
     />
     <script src="js/produktgalleri.js" defer></script>
+    <script src="js/webshop.js" defer></script>
     <title>Avengers: Doomsday Quinjet | Byggboden</title>
 
     <link rel="stylesheet" href="css/style.css" />
@@ -39,7 +40,8 @@
         </nav>
 
         <a class="cart-link" href="varukorg.html">
-          Varukorg <span class="cart-count" data-cart-count>0</span>
+          Varukorg
+          <span class="cart-count items-in-basket" data-cart-count>0</span>
         </a>
       </div>
     </header>
@@ -130,9 +132,23 @@
             och är märkt för byggare från 9 år.
           </p>
           <p class="product-price">749 kr</p>
-          <button class="button" type="button" disabled>
+          <button
+            class="button"
+            type="button"
+            onclick="
+              addToBasket(
+                this,
+                '76347',
+                'Avengers: Doomsday Quinjet',
+                749,
+                'images/mini-quinjet-front.png',
+                true,
+              )
+            "
+          >
             Lägg till i varukorg
           </button>
+          <div class="cart-notice" id="notify" role="status"></div>
         </div>
       </article>
     </main>
