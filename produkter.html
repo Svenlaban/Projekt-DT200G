@@ -46,82 +46,123 @@
     <main class="shell page-content" id="innehall" tabindex="-1">
       <h1 class="page-title">Produkter</h1>
 
-      <ul class="product-grid">
-        <li>
-          <a class="product-card" href="produkt-quinjet.html">
-            <picture class="product-photo">
-              <source
-                srcset="images/mini-quinjet-front.webp"
-                type="image/webp"
-              />
-              <img src="images/mini-quinjet-front.png" alt="" />
-            </picture>
-            <h2>Avengers: Doomsday Quinjet</h2>
-            <p class="product-card-price">749 kr</p>
-          </a>
-        </li>
+      <div class="catalog-notice" id="notify" role="status"></div>
 
-        <li>
-          <a class="product-card" href="produkt-galactus.html">
-            <picture class="product-photo">
-              <source
-                srcset="images/mini-galactus-front.webp"
-                type="image/webp"
-              />
-              <img src="images/mini-galactus-front.png" alt="" loading="lazy" />
-            </picture>
-            <h2>Fantastic Four mot Galactus – byggfigur</h2>
-            <p class="product-card-price">799 kr</p>
-          </a>
-        </li>
+<ul class="product-grid">
+  <li class="product-card">
+    <a class="product-card-link" href="produkt-quinjet.html">
+      <picture class="product-photo">
+        <source srcset="images/mini-quinjet-front.webp" type="image/webp" />
+        <img src="images/mini-quinjet-front.png" alt="" />
+      </picture>
+      <h2>Avengers: Doomsday Quinjet</h2>
+      <p class="product-card-price">749 kr</p>
+    </a>
+    <button
+      class="button product-card-buy"
+      type="button"
+      aria-label="Lägg till i varukorg – Avengers: Doomsday Quinjet"
+      onclick="addToBasket(this, '76347', 'Avengers: Doomsday Quinjet', 749, 'images/mini-quinjet-front.png', true)"
+    >
+      Lägg till i varukorg
+    </button>
+  </li>
 
-        <li>
-          <a class="product-card" href="produkt-gameboy.html">
-            <picture class="product-photo">
-              <source srcset="images/mini-game-front.webp" type="image/webp" />
-              <img src="images/mini-game-front.png" alt="" loading="lazy" />
-            </picture>
-            <h2>Game Boy</h2>
-            <p class="product-card-price">799 kr</p>
-          </a>
-        </li>
+  <li class="product-card">
+    <a class="product-card-link" href="produkt-galactus.html">
+      <picture class="product-photo">
+        <source srcset="images/mini-galactus-front.webp" type="image/webp" />
+        <img src="images/mini-galactus-front.png" alt="" loading="lazy" />
+      </picture>
+      <h2>Fantastic Four mot Galactus – byggfigur</h2>
+      <p class="product-card-price">799 kr</p>
+    </a>
+    <button
+      class="button product-card-buy"
+      type="button"
+      aria-label="Lägg till i varukorg – Fantastic Four mot Galactus – byggfigur"
+      onclick="addToBasket(this, '76316', 'Fantastic Four mot Galactus – byggfigur', 799, 'images/mini-galactus-front.png', true)"
+    >
+      Lägg till i varukorg
+    </button>
+  </li>
 
-        <li>
-          <a class="product-card" href="produkt-snoglob.html">
-            <picture class="product-photo">
-              <source srcset="images/mini-globe-front.webp" type="image/webp" />
-              <img src="images/mini-globe-front.png" alt="" loading="lazy" />
-            </picture>
-            <h2>Vintrig snöglob</h2>
-            <p class="product-card-price">349 kr</p>
-          </a>
-        </li>
+  <li class="product-card">
+    <a class="product-card-link" href="produkt-gameboy.html">
+      <picture class="product-photo">
+        <source srcset="images/mini-game-front.webp" type="image/webp" />
+        <img src="images/mini-game-front.png" alt="" loading="lazy" />
+      </picture>
+      <h2>Game Boy</h2>
+      <p class="product-card-price">799 kr</p>
+    </a>
+    <button
+      class="button product-card-buy"
+      type="button"
+      aria-label="Lägg till i varukorg – Game Boy"
+      onclick="addToBasket(this, '72046', 'Game Boy', 799, 'images/mini-game-front.png', true)"
+    >
+      Lägg till i varukorg
+    </button>
+  </li>
 
-        <li>
-          <a class="product-card" href="produkt-jukebox.html">
-            <picture class="product-photo">
-              <source
-                srcset="images/mini-jukebox-front.webp"
-                type="image/webp"
-              />
-              <img src="images/mini-jukebox-front.png" alt="" loading="lazy" />
-            </picture>
-            <h2>Retro Jukebox</h2>
-            <p class="product-card-price">399 kr</p>
-          </a>
-        </li>
+  <li class="product-card">
+    <a class="product-card-link" href="produkt-snoglob.html">
+      <picture class="product-photo">
+        <source srcset="images/mini-globe-front.webp" type="image/webp" />
+        <img src="images/mini-globe-front.png" alt="" loading="lazy" />
+      </picture>
+      <h2>Vintrig snöglob</h2>
+      <p class="product-card-price">349 kr</p>
+    </a>
+    <button
+      class="button product-card-buy"
+      type="button"
+      aria-label="Lägg till i varukorg – Vintrig snöglob"
+      onclick="addToBasket(this, '40918', 'Vintrig snöglob', 349, 'images/mini-globe-front.png', true)"
+    >
+      Lägg till i varukorg
+    </button>
+  </li>
 
-        <li>
-          <a class="product-card" href="produkt-sentinel.html">
-            <picture class="product-photo">
-              <source srcset="images/mini-sent-front.webp" type="image/webp" />
-              <img src="images/mini-sent-front.png" alt="" loading="lazy" />
-            </picture>
-            <h2>Episk strid: Avengers: Doomsday</h2>
-            <p class="product-card-price">1 299 kr</p>
-          </a>
-        </li>
-      </ul>
+  <li class="product-card">
+    <a class="product-card-link" href="produkt-jukebox.html">
+      <picture class="product-photo">
+        <source srcset="images/mini-jukebox-front.webp" type="image/webp" />
+        <img src="images/mini-jukebox-front.png" alt="" loading="lazy" />
+      </picture>
+      <h2>Retro Jukebox</h2>
+      <p class="product-card-price">399 kr</p>
+    </a>
+    <button
+      class="button product-card-buy"
+      type="button"
+      aria-label="Lägg till i varukorg – Retro Jukebox"
+      onclick="addToBasket(this, '40914', 'Retro Jukebox', 399, 'images/mini-jukebox-front.png', true)"
+    >
+      Lägg till i varukorg
+    </button>
+  </li>
+
+  <li class="product-card">
+    <a class="product-card-link" href="produkt-sentinel.html">
+      <picture class="product-photo">
+        <source srcset="images/mini-sent-front.webp" type="image/webp" />
+        <img src="images/mini-sent-front.png" alt="" loading="lazy" />
+      </picture>
+      <h2>Episk strid: Avengers: Doomsday</h2>
+      <p class="product-card-price">1 299 kr</p>
+    </a>
+    <button
+      class="button product-card-buy"
+      type="button"
+      aria-label="Lägg till i varukorg – Episk strid: Avengers: Doomsday"
+      onclick="addToBasket(this, '76348', 'Episk strid: Avengers: Doomsday', 1299, 'images/mini-sent-front.png', true)"
+    >
+      Lägg till i varukorg
+    </button>
+  </li>
+<
     </main>
 
     <footer class="site-footer">
