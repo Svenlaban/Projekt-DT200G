@@ -3,7 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Se dina valda byggset i Byggbodens demovarukorg.">
+    <meta
+      name="description"
+      content="Se dina valda byggset i Byggbodens demovarukorg."
+    >
     <title>Varukorg | Byggboden</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -17,7 +20,12 @@
     <header class="site-header" id="start">
       <div class="header-inner shell">
         <a class="brand" href="index.html">
-          <img src="images/logotyp.svg" alt="Byggboden" width="144" height="36">
+          <img
+            src="images/logotyp.svg"
+            alt="Byggboden"
+            width="144"
+            height="36"
+          >
         </a>
 
         <nav class="main-nav" aria-label="Huvudmeny">
@@ -29,7 +37,8 @@
         </nav>
 
         <a class="cart-link" href="varukorg.html" aria-current="page">
-          Varukorg <span class="cart-count items-in-basket" data-cart-count>0</span>
+          Varukorg
+          <span class="cart-count items-in-basket" data-cart-count>0</span>
         </a>
       </div>
     </header>
@@ -38,17 +47,28 @@
       <h1 class="page-title">Varukorg</h1>
 
       <div class="cart-panel">
-        <ul class="cart-list" id="basket" aria-label="Valda byggset" aria-live="polite">
+        <ul
+          class="cart-list"
+          id="basket"
+          aria-label="Valda byggset"
+          aria-live="polite"
+        >
           <li>Din varukorg är tom.</li>
         </ul>
         <div class="cart-actions">
           <a class="button" href="produkter.html">Se alla byggset</a>
-          <button class="button checkout-button" type="button" onclick="emptyBasket()">
+          <button
+            class="button checkout-button"
+            type="button"
+            onclick="emptyBasket()"
+          >
             Töm varukorgen
           </button>
         </div>
         <div class="cart-notice" id="notify" role="status"></div>
-        <noscript><p>Aktivera JavaScript för att använda varukorgen.</p></noscript>
+        <noscript
+          ><p>Aktivera JavaScript för att använda varukorgen.</p></noscript
+        >
       </div>
     </main>
 
