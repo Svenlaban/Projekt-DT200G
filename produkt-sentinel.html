@@ -154,23 +154,11 @@
         <section class="product-video" aria-labelledby="product-video-title">
           <h2 id="product-video-title">Produktfilm</h2>
 
-          <div class="product-video-frame">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/8XYykmiDieA"
-              title="Ashnflash recenserar LEGO Sentinel, set 76348"
-              loading="lazy"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allow="encrypted-media; picture-in-picture"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <p class="product-video-note">
-            Tillfälligt klipp / placeholder.
-            <a href="https://www.youtube.com/watch?v=8XYykmiDieA"
-              >Öppna på YouTube</a
-            >
-          </p>
+          <video controls preload="none" poster="images/sentinel-poster.webp">
+            <source src="video/sentinel.webm" type="video/webm" />
+            <source src="video/sentinel.mp4" type="video/mp4" />
+            <a href="video/sentinel.mp4">Öppna byggfilmen i MP4-format</a>
+          </video>
         </section>
       </article>
     </main>
